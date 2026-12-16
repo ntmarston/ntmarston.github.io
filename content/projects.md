@@ -51,6 +51,10 @@ sections:
         <img src="/gallery-figs/detJ-0piSection-2DOF.png" alt="Figure">
         <figcaption>Visualization of phase-space topology of the chaotic Mercury-Venus-Jupiter system (2 Degrees of Freedom)</figcaption>
         </a>
+        <a href="/gallery/persimincldist/" class="gallery-item">
+        <img src="/gallery-figs/perSimInclDist.png" alt="Figure">
+        <figcaption>Inclination distributions of compact objects embedded in an AGN disk (preliminary results).</figcaption>
+        </a>
         </div>
     design:
       columns: 1
