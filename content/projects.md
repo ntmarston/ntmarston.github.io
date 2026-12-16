@@ -22,6 +22,7 @@ sections:
       columns: 3
 
   - block: markdown
+    id: gallery
     content:
       title: Figure Gallery
       text: |
