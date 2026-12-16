@@ -46,6 +46,10 @@ sections:
         <img src="/gallery-figs/ResultWDTripleMassRatios.png" alt="Figure">
         <figcaption>N-body simulation outcomes of binary-single scatterings involving three white dwarfs, shown with respect to inner and outer mass ratio ($m_3$ is the incident star).</figcaption>
         </a>
+        <a href="/gallery/detj-0pisection-2dof/" class="gallery-item">
+        <img src="/gallery-figs/detJ-0piSection-2DOF.png" alt="Figure">
+        <figcaption>Visualization of phase-space topology of the chaotic Mercury-Venus-Jupiter system (2 Degrees of Freedom)</figcaption>
+        </a>
         </div>
     design:
       columns: 1
